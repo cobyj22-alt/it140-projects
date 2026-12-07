@@ -7,58 +7,61 @@
 
 **Theme:**
 
-TODO: Name and briefly describe your game's theme.
-
+Cyber Lockdown: The Rogue AI  A cybersecurity-themed adventure game set inside a high-security technology facility.
 **Storyline:**
 
-TODO: In one short paragraph, explain the setting, the player's goal, the items
-the player must gather, and the threat created by the villain.
 
+
+A rogue artificial intelligence named Raiden has taken control of a technology facility, compromising its security systems and locking down the building. The player assumes the role of a cybersecurity specialist tasked with restoring control of the facility. Starting in the Security Lobby, the player must explore different rooms and collect six essential cybersecurity tools: an Access Card, Firewall Module, Decryption Key, Network Scanner, Antivirus Drive, and Recovery Disk. The player must collect all six items before entering the AI Control Chamber to defeat Raiden. Encountering Raiden before collecting all six items will result in losing the game.
 ## Rooms
 
 Project One requires a minimum of eight rooms.
 
-1. TODO: Start room
-2. TODO: Room
-3. TODO: Room
-4. TODO: Room
-5. TODO: Room
-6. TODO: Room
-7. TODO: Room
-8. TODO: Villain room
+Security Lobby (Start Room)
 
-Add more rooms if your design needs them.
+Security Office
+
+Network Operations Center
+
+Server Room
+
+Research Lab
+
+Communications Room
+
+Backup Storage Room
+
+AI Control Chamber (Villain Room)
+
 
 ## Items
 
 With the minimum eight-room design, Project One requires at least six items.
 Every room except the start room and villain room must contain one item.
 
-1. TODO: Item
-2. TODO: Item
-3. TODO: Item
-4. TODO: Item
-5. TODO: Item
-6. TODO: Item
+1. Access Card
+2. Firewall Module
+3. Decryption Key
+4. Network Scanner
+5. Antivirus Drive
+6. Recovery Disk
 
-If you add rooms beyond the minimum, add an item for every additional room
-except the start room and villain room.
 
 ## Villain
 
-TODO: Identify and briefly describe the villain.
+Raiden is a rogue artificial intelligence that has taken control of the technology facility and compromised its security systems. Raiden resides in the AI Control Chamber, where it maintains control over the facility's network and operations. The player must collect all six cybersecurity tools before confronting Raiden to regain control of the facility and win the game.
 
 ## Storyboard and Map Check
 
 Before submitting, compare this storyboard with `game_map.drawio`.
 
-* [ ] I included eight (8) rooms.
-* [ ] I included six (6) collectable items.
-* [ ] The start room has no item.
+* [x] I included eight (8) rooms.
+* [x] I included six (6) collectable items.
+* [x] The start room has no item.
 * [ ] The villain room has no item.
-* [ ] Every room except the start room and villain room contains one item.
-* [ ] Room, item, and villain names match my map.
-* [ ] The map allows the player to collect all required items before the
+* [x] Every room except the start room and villain room contains one item.
+* [x] Room, item, and villain names match my map.
+* [x] The map allows the player to collect all required items before the
   villain is encountered.
 
 ## Project Two Handoff

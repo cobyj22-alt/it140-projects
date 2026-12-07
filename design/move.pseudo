@@ -7,19 +7,66 @@
 # Write pseudocode, not Python code. Use clear indentation and course-appropriate
 # keywords such as INPUT, OUTPUT, IF, ELSE, WHILE, SET, or similar terms.
 
-# TODO 1: Identify the information the movement process needs.
-# Consider the player's current room and movement command.
+START main
 
-# TODO 2: Prompt for and receive the player's movement command.
+    # 1. Initialize player information
+    SET current_room = "Security Lobby"
+    SET inventory = empty list
+    SET game_over = False
 
-# TODO 3: Validate whether the requested movement is possible from the
-# current room. Show the decision clearly.
+    # 6. Repeat gameplay until the game ends
+    WHILE game_over = False
 
-# TODO 4: Describe what happens when the movement command is valid.
-# Include the room update and player output.
+        OUTPUT "Current room: ", current_room
+        OUTPUT "Inventory: ", inventory
 
-# TODO 5: Describe what happens when the movement command is invalid.
-# Include the output the player should receive.
+        # 2. Prompt player for a command
+        OUTPUT "Enter go north, go south, go east,
+                go west, or get item:"
+        INPUT command
 
-# TODO 6: Show how movement fits into repeated gameplay.
-# The final game continues accepting commands until a required ending occurs.
+        IF command begins with "go"
+            EXTRACT direction from command
+            SET current_room = move(direction, current_room)
+        ELSE IF command begins with "get"
+            EXTRACT item from command
+            SET inventory = get_item(item, current_room, inventory)
+        ELSE
+            OUTPUT "Invalid command. Try again."
+        END IF
+
+        IF current_room = "AI Control Chamber"
+            IF inventory contains all six required items
+                OUTPUT "You defeated Raiden! You win!"
+            ELSE
+                OUTPUT "Raiden defeated you. Game over!"
+            END IF
+
+            SET game_over = True
+        END IF
+
+    END WHILE
+
+END main
+
+
+START move(direction, current_room)
+
+    # 3. Validate the requested direction
+    IF direction is an available exit from current_room
+
+        # 4. Process valid movement
+        SET current_room = room in chosen direction
+        OUTPUT "You have entered: ", current_room
+
+    ELSE
+
+        # 5. Process invalid movement
+        OUTPUT "You cannot go that way."
+        OUTPUT available exits from current_room
+
+    END IF
+
+    RETURN current_room
+
+END move
